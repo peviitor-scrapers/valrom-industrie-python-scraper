@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-11-28T15:17:42.884502+00:00",
+  "validatedAt": "2026-12-04T12:30:21.480843+00:00",
   "source": "ANAF",
   "brand": "Valrom",
   "anaf": {
@@ -56,19 +56,7 @@
     "onrcStatus": 0,
     "onrcStatusLabel": "Funcțiune"
   },
-  "peviitor": {
-    "id": "8529679",
-    "company": "VALROM INDUSTRIE SRL",
-    "brand": "VALROM INDUSTRIE SRL",
-    "status": "activ",
-    "location": [
-      "BUCURESTI SECTORUL 6"
-    ],
-    "lastScraped": "2026-11-16",
-    "scraperFile": "https://github.com/sebiboga/anofm",
-    "_version_": 1882621765531729920,
-    "_root_": "8529679"
-  },
+  "peviitor": null,
   "summary": {
     "company": "VALROM INDUSTRIE SRL",
     "cif": "8529679",
