@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-05T15:24:49.893002+00:00",
+  "validatedAt": "2026-12-06T15:27:18.479773+00:00",
   "source": "ANAF",
   "brand": "Valrom",
   "anaf": {
@@ -70,9 +70,9 @@
     "career": [
       "https://www.valrom.ro/cariere/"
     ],
-    "lastScraped": "2026-12-04",
+    "lastScraped": "2026-12-05",
     "scraperFile": "https://github.com/peviitor-scrapers/valrom-industrie-python-scraper/actions/workflows/scrape.yml",
-    "_version_": 1883656506803486720,
+    "_version_": 1883750310923468800,
     "_root_": "08529679"
   },
   "summary": {
