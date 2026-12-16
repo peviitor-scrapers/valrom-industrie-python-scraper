@@ -14,7 +14,7 @@
 
 ## Current Job Listings (24)
 
-_Generated: 2026-12-16T02:05:43.237585+00:00_
+_Generated: 2026-12-16T16:55:03.415289+00:00_
 
 ### Reprezentant Vanzari Valcea, Dolj, Gorj
 
