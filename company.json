@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-18T12:17:49.951755+00:00",
+  "validatedAt": "2026-12-19T11:43:59.699852+00:00",
   "source": "ANAF",
   "brand": "Valrom",
   "anaf": {
@@ -57,16 +57,25 @@
     "onrcStatusLabel": "Funcțiune"
   },
   "peviitor": {
-    "id": "8529679",
+    "id": "08529679",
     "company": "VALROM INDUSTRIE SRL",
+    "brand": "Valrom",
     "status": "activ",
     "location": [
-      "judet: Bucureşti",
-      "localitate: Bucureşti Sectorul 6",
-      "adresa: România, Bucureşti, Bucureşti Sectorul 6, B-dul PRECIZIEI, 28, 6"
+      "MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL PRECIZIEI, NR.28"
     ],
-    "_version_": 1883904353768570883,
-    "_root_": "8529679"
+    "website": [
+      "https://www.valrom.ro"
+    ],
+    "career": [
+      "https://www.valrom.ro/cariere/"
+    ],
+    "lastScraped": "2026-12-18",
+    "scraperFile": "https://github.com/peviitor-scrapers/valrom-industrie-python-scraper/actions/workflows/scrape.yml",
+    "blocked": "no",
+    "noscraper": "no",
+    "_version_": 1884916306587680768,
+    "_root_": "08529679"
   },
   "summary": {
     "company": "VALROM INDUSTRIE SRL",
