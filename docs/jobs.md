@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL PRECIZIEI, NR.28 |
 | Website | [https://www.valrom.ro](https://www.valrom.ro) |
 | Careers | [https://www.valrom.ro/cariere/](https://www.valrom.ro/cariere/) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
 ## Current Job Listings (9)
 
-_Generated: 2026-12-27T12:54:32.668344+00:00_
+_Generated: 2026-12-28T15:58:47.144979+00:00_
 
 ### Reprezentant Vanzari Valcea, Dolj, Gorj
 
